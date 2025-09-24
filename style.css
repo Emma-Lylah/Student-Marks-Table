@@ -1,0 +1,25 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+table{
+    border-collapse: collapse;
+    margin:auto;
+    width:60%;
+    background:#e8d1d1;
+}
+th{
+    padding:auto;
+    font-weight: bold;
+    background:#ebc1c1;
+}
+td{
+    padding:0px 110px;
+}
+td:hover{
+    background:#fffa5e;
+}
+th:hover{
+    background:#fffa5e;
+}
